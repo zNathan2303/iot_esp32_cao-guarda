@@ -1,0 +1,57 @@
+{
+    "version": 1,
+    "author": "Anonymous maker",
+    "editor": "wokwi",
+    "parts": [
+      { "type": "wokwi-breadboard-half", "id": "bb1", "top": -233.4, "left": 118, "attrs": {} },
+      { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -153.6, "left": -43.16, "attrs": {} },
+      {
+        "type": "wokwi-led",
+        "id": "led1",
+        "top": -224.4,
+        "left": 128.6,
+        "attrs": { "color": "green" }
+      },
+      {
+        "type": "wokwi-led",
+        "id": "led2",
+        "top": -224.4,
+        "left": 186.2,
+        "attrs": { "color": "red" }
+      },
+      {
+        "type": "wokwi-resistor",
+        "id": "r1",
+        "top": -129.6,
+        "left": 124.25,
+        "rotate": 90,
+        "attrs": { "value": "1000" }
+      },
+      {
+        "type": "wokwi-resistor",
+        "id": "r2",
+        "top": -129.6,
+        "left": 181.85,
+        "rotate": 90,
+        "attrs": { "value": "1000" }
+      }
+    ],
+    "connections": [
+      [ "esp:TX", "$serialMonitor:RX", "", [] ],
+      [ "esp:RX", "$serialMonitor:TX", "", [] ],
+      [ "esp:GND.2", "bb1:bn.1", "black", [ "h28.8", "v87.7" ] ],
+      [ "bb1:bn.3", "led1:C", "black", [ "v17.9", "h-65.6", "v-96" ] ],
+      [ "bb1:bn.5", "led2:C", "black", [ "v0" ] ],
+      [ "esp:18", "bb1:2b.j", "green", [ "h0" ] ],
+      [ "led1:A", "bb1:2t.a", "", [ "$bb" ] ],
+      [ "led1:C", "bb1:1t.a", "", [ "$bb" ] ],
+      [ "r1:1", "bb1:2t.d", "", [ "$bb" ] ],
+      [ "r1:2", "bb1:2b.h", "", [ "$bb" ] ],
+      [ "led2:A", "bb1:8t.a", "", [ "$bb" ] ],
+      [ "led2:C", "bb1:7t.a", "", [ "$bb" ] ],
+      [ "esp:19", "bb1:8b.j", "red", [ "v-9.6", "h153.6" ] ],
+      [ "r2:1", "bb1:8t.d", "", [ "$bb" ] ],
+      [ "r2:2", "bb1:8b.h", "", [ "$bb" ] ]
+    ],
+    "dependencies": {}
+  }
