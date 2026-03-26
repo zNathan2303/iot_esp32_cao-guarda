@@ -4,4 +4,4 @@ Formato do circuito está em `diagram.json`
 
 Código do circuito está em `cao-guarda.ino`
 
-Vídeo do circuito está em:
+Vídeo do circuito está em: https://www.youtube.com/watch?v=kBYEfswBglY
